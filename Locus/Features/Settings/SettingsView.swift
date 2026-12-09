@@ -43,12 +43,12 @@ struct SettingsView: View {
                     Button {
                         exportBackup()
                     } label: {
-                        Label(L("导出 Locus 备份"), systemImage: "square.and.arrow.up")
+                        Label(L("导出备份"), systemImage: "square.and.arrow.up")
                     }
                     Button {
                         importBackup()
                     } label: {
-                        Label(L("导入 Locus 备份"), systemImage: "square.and.arrow.down")
+                        Label(L("导入备份"), systemImage: "square.and.arrow.down")
                     }
                 } header: {
                     Text(L("搜索与数据"))
